@@ -1,0 +1,12 @@
+venv/
+keys/
+.DS_Store
+*.mp3
+*.mp4
+__pycache__/
+*.pyc
+.vscode/
+before.jpg
+after.png
+before_after.html
+choices.html
